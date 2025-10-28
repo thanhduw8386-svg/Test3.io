@@ -1,0 +1,158 @@
+/* Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #fff7fb;
+  color: #333;
+}
+
+/* Header */
+.hero {
+  text-align: center;
+  background: linear-gradient(180deg, #ffd9e8, #ffeaf3);
+  padding: 40px 20px;
+  border-bottom: 1px solid #ffd0e3;
+}
+.hero h1 {
+  color: #ff4fa3;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.hero .subtitle {
+  color: #a84a7a;
+  font-size: 1rem;
+}
+
+/* Kỹ năng */
+.skills-section {
+  max-width: 1080px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+.skills-section h2 {
+  color: #ff4fa3;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.skill-card {
+  background: #fff;
+  border: 1px solid #ffd0e3;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(255, 79, 163, 0.08);
+  transition: transform 0.2s, background 0.3s;
+}
+.skill-card:hover {
+  transform: translateY(-5px);
+  background: #ffeaf3;
+}
+.skill-card i {
+  font-size: 2rem;
+  color: #ff4fa3;
+  margin-bottom: 12px;
+}
+.skill-card h3 {
+  color: #a84a7a;
+  margin-bottom: 8px;
+}
+.skill-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Dự án */
+.projects-section {
+  max-width: 1080px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.projects-section h2 {
+  color: #ff4fa3;
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.project-list {
+  list-style: none;
+  padding-left: 0;
+  color: #a84a7a;
+}
+.project-list li {
+  margin-bottom: 10px;
+  background: #fff;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #ffd0e3;
+  box-shadow: 0 4px 12px rgba(255, 79, 163, 0.05);
+}
+
+/* Chứng chỉ */
+.certificates-section {
+  max-width: 1080px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.certificates-section h2 {
+  color: #ff4fa3;
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.certificate-card {
+  background: #fff;
+  border: 1px solid #ffd0e3;
+  padding: 14px 20px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #a84a7a;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(255, 79, 163, 0.08);
+  transition: background 0.3s;
+}
+.certificate-card:hover {
+  background: #ffeaf3;
+}
+.certificate-image {
+  margin-top: 20px;
+  display: none;
+}
+.certificate-image.show {
+  display: block;
+}
+.certificate-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(255, 79, 163, 0.1);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #ffeaf3;
+  border-top: 1px solid #ffd0e3;
+}
+.back-link {
+  color: #ff4fa3;
+  font-weight: bold;
+  text-decoration: none;
+}
+.back-link:hover {
+  text-decoration: underline;
+}

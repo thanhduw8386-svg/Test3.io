@@ -1,0 +1,145 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0e1621;
+  color: #eaeaea;
+  margin: 0;
+  padding: 0;
+}
+
+header.banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1f2a38; /* màu nổi bật hơn */
+  padding: 20px 0;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.7); /* làm nổi bật */
+}
+
+header .brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+header .logo {
+  width: 60px;
+  height: 60px;
+  background-color: #ff9f1c; /* logo nổi bật */
+  color: #0e1621;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  border-radius: 10px;
+  font-size: 24px;
+}
+
+.project-page {
+  display: flex;
+  justify-content: center;
+}
+
+.project-container {
+  display: flex;
+  gap: 20px;
+  width: 90%;
+  max-width: 1000px;
+}
+
+/* Nội dung */
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.hover-slide {
+  background-color: #243447;
+  padding: 10px;
+  border-radius: 12px;
+  opacity: 0;
+  transform: translateX(-15px);
+  transition: all 0.6s ease;
+}
+
+.hover-slide.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.hover-slide:hover {
+  transform: translateX(0) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+  border-left: 4px solid #ff9f1c;
+}
+
+/* Tiêu đề căn giữa, màu nổi */
+.hover-slide h3 {
+  text-align: center;
+  color: #ff9f1c;
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Chart hover */
+.chart-hover-slide {
+  flex: 1;
+  max-width: 320px;
+  height: 280px;
+  background-color: #243447;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(-15px);
+  transition: all 0.6s ease, transform 0.3s ease;
+}
+
+.chart-hover-slide.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.chart-hover-slide:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+  border: 2px solid #ff9f1c;
+  z-index: 10;
+}
+
+/* Chart canvas */
+#emailChart {
+  width: 100% !important;
+  height: 100% !important;
+}
+header.banner {
+  display: flex;
+  justify-content: space-between; /* logo + nút hai bên */
+  align-items: center;
+  background-color: #1f2a38;
+  padding: 20px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+}
+
+.home-btn {
+  text-decoration: none;
+  background-color: #ff9f1c;
+  color: #0e1621;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #e68a00;
+  transform: translateY(-2px);
+}

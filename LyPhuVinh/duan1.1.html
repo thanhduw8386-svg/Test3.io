@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dự Án Cá Nhân - Lý Phú Vinh</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'sans-serif'],
+          },
+          colors: {
+            'brand-blue': '#0077ff',
+            'brand-light': '#e8f3ff',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in {
+      animation: fadeIn 0.8s ease-in-out forwards;
+    }
+  </style>
+</head>
+
+<body class="bg-brand-light text-gray-800 font-sans">
+
+  <!-- HEADER -->
+  <header class="bg-gradient-to-r from-brand-blue to-sky-400 text-white shadow-md p-4 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <div class="bg-white text-brand-blue font-bold text-xl w-10 h-10 flex items-center justify-center rounded-md shadow-md">CV</div>
+        <div>
+          <div class="font-bold text-lg">Lý Phú Vinh</div>
+          <div class="text-sm text-blue-100">Portfolio cá nhân & giới thiệu bản thân</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="max-w-6xl mx-auto p-6 md:p-10">
+    <!-- Quay lại -->
+    <a href="index.html" class="inline-flex items-center text-brand-blue hover:text-blue-600 transition-colors group mb-8">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 transform group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+      </svg>
+      Quay lại trang chủ
+    </a>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      
+      <!-- CỘT CHÍNH -->
+      <div class="md:col-span-2 space-y-10 fade-in">
+        <h1 class="text-4xl md:text-5xl font-bold text-brand-blue">Website CV Cá Nhân</h1>
+        <p class="text-lg text-gray-600">
+          Dự án được phát triển nhằm giới thiệu bản thân, kinh nghiệm và kỹ năng thông qua một trang web hiện đại, thân thiện và mang phong cách riêng.
+        </p>
+
+        <!-- HÌNH ẢNH -->
+        <div>
+          <h2 class="text-2xl font-semibold text-gray-700 mb-4 border-b-2 border-brand-blue pb-2">Hình ảnh minh họa</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <img src="img/anhv1.jpg" alt="Ảnh giao diện 1"
+              class="rounded-xl shadow-lg object-cover w-full h-auto transform hover:scale-105 transition-transform duration-300">
+            <img src="img/Ảnh chụp màn hình 2025-10-28 160517.png" alt="Ảnh giao diện 2"
+              class="rounded-xl shadow-lg object-cover w-full h-auto transform hover:scale-105 transition-transform duration-300">
+          </div>
+        </div>
+
+        <!-- MỤC TIÊU -->
+        <section>
+          <h2 class="text-2xl font-semibold text-gray-700 mb-3 border-b-2 border-brand-blue pb-2">Mục tiêu dự án</h2>
+          <p class="text-gray-600 leading-relaxed">
+            Xây dựng một trang web cá nhân có giao diện trực quan, màu sắc nhẹ nhàng, giúp người xem dễ dàng nắm bắt thông tin về tôi và các dự án tôi thực hiện.
+          </p>
+        </section>
+
+        <!-- TÍNH NĂNG -->
+        <section>
+          <h2 class="text-2xl font-semibold text-gray-700 mb-3 border-b-2 border-brand-blue pb-2">Tính năng nổi bật</h2>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <span class="text-brand-blue mr-2">✔</span>
+              Giao diện sáng, bố cục gọn gàng, tối ưu hiển thị trên mọi thiết bị.
+            </li>
+            <li class="flex items-start">
+              <span class="text-brand-blue mr-2">✔</span>
+              Hiệu ứng chuyển động nhẹ nhàng, tạo cảm giác tự nhiên khi cuộn trang.
+            </li>
+            <li class="flex items-start">
+              <span class="text-brand-blue mr-2">✔</span>
+              Tích hợp màu sắc hài hòa, thân thiện với mắt người dùng.
+            </li>
+          </ul>
+        </section>
+
+        <!-- THÁCH THỨC -->
+        <section>
+          <h2 class="text-2xl font-semibold text-gray-700 mb-3 border-b-2 border-brand-blue pb-2">Thách thức & Giải pháp</h2>
+          <p class="text-gray-600 leading-relaxed mb-3">
+            Thách thức chính là làm sao để thiết kế vừa bắt mắt vừa giữ được sự tinh tế, đồng thời đảm bảo hiệu năng tốt trên mọi trình duyệt.
+          </p>
+          <p class="text-gray-600 leading-relaxed">
+            <strong>Giải pháp:</strong> Tối ưu hóa hình ảnh, dùng Tailwind để giảm CSS dư thừa, đồng thời sử dụng animation nhẹ thay vì hiệu ứng phức tạp.
+          </p>
+        </section>
+
+        <!-- BÀI HỌC -->
+        <section>
+          <h2 class="text-2xl font-semibold text-gray-700 mb-3 border-b-2 border-brand-blue pb-2">Bài học & Kinh nghiệm</h2>
+          <p class="text-gray-600 leading-relaxed">
+            Tôi học được cách quản lý màu sắc, nhịp điệu thiết kế và bố cục UI hợp lý. Ngoài ra, việc viết lại mã theo cấu trúc Tailwind giúp tôi hiểu sâu hơn về tái sử dụng và tối ưu giao diện.
+          </p>
+        </section>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="fade-in space-y-6">
+        <div class="bg-white rounded-lg shadow-md border border-blue-100">
+          <div class="p-5 border-b border-blue-100">
+            <h3 class="text-lg font-semibold text-brand-blue flex items-center">
+              🧾 Thông tin dự án
+            </h3>
+          </div>
+          <div class="p-5 text-gray-600 space-y-2 text-sm">
+            <p><strong>Loại:</strong> Website cá nhân</p>
+      
+            <p><strong>Thời gian:</strong> 2 tuần</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md border border-blue-100">
+          <div class="p-5 border-b border-blue-100">
+            <h3 class="text-lg font-semibold text-brand-blue flex items-center">⚙ Công nghệ sử dụng</h3>
+          </div>
+          <div class="p-5 flex flex-wrap gap-2">
+            <span class="bg-brand-light text-brand-blue px-3 py-1 rounded-full text-sm font-medium">HTML5</span>
+            <span class="bg-brand-light text-brand-blue px-3 py-1 rounded-full text-sm font-medium">CSS3</span>
+   
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sở thích - Hoàng Đinh Khánh Linh</title>
+  <link rel="stylesheet" href="hobbies.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Header -->
+    <header class="hero">
+      <h1><i class="fa-solid fa-heart"></i> Sở thích của Linh</h1>
+      <p class="subtitle">Thế giới nhỏ đầy màu sắc và cảm hứng</p>
+    </header>
+
+    <!-- Grid sở thích -->
+    <section class="hobbies-grid">
+      <div class="hobby-card">
+        <i class="fa-solid fa-paintbrush"></i>
+        <h3>Vẽ tranh 2D</h3>
+        <p>Thích vẽ nhân vật, phong cảnh, và những thứ dễ thương bằng màu pastel hoặc digital art.</p>
+      </div>
+
+      <div class="hobby-card">
+        <i class="fa-solid fa-tv"></i>
+        <h3>Xem anime</h3>
+        <p>Yêu thích những câu chuyện cảm động, hình ảnh lung linh và nhân vật truyền cảm hứng.</p>
+      </div>
+
+      <div class="hobby-card">
+        <i class="fa-solid fa-book-open-reader"></i>
+        <h3>Đọc truyện</h3>
+        <p>Đọc cả truyện chữ lẫn truyện tranh, từ lãng mạn đến giả tưởng, miễn là có cảm xúc.</p>
+      </div>
+    </section>
+
+    <!-- Bộ sưu tập tranh -->
+    <section class="gallery">
+  <h2><i class="fa-solid fa-image"></i> Bộ sưu tập tranh của Linh</h2>
+  <div class="gallery-grid">
+    <img src="img/c.jpg" alt="Tranh 1" onclick="zoomImage(this)">
+    <img src="img/d.jpg" alt="Tranh 2" onclick="zoomImage(this)">
+    <img src="img/e.jpg" alt="Tranh 3" onclick="zoomImage(this)">
+    <!-- Thêm ảnh tùy thích -->
+  </div>
+       <!-- Khung popup ảnh -->
+  <div id="zoomBox" onclick="closeZoom()">
+    <img id="zoomedImg" src="" alt="Phóng to">
+  </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+         <a href="idex.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Quay lại trang chủ </a>
+    </footer>
+  </div>
+ <script>
+  function zoomImage(img) {
+    const zoomBox = document.getElementById("zoomBox");
+    const zoomedImg = document.getElementById("zoomedImg");
+    zoomedImg.src = img.src;
+    zoomBox.classList.add("show");
+  }
+
+  function closeZoom() {
+    document.getElementById("zoomBox").classList.remove("show");
+  }
+</script>
+</body>
+</html>

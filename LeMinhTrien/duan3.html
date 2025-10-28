@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dự án 3: Trang Web Tin Tức</title>
+  <style>
+    :root {
+      --primary:#06b6d4;
+      --accent:#fb7185;
+      --bg:#f9fafb;
+      --text:#1f2937;
+      --muted:#64748b;
+      --card:#ffffff;
+      --border:#e5e7eb;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial, sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    a{text-decoration:none;color:var(--primary)}
+    header{background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;padding:16px}
+    header h1{margin:0;font-size:24px}
+    nav{margin-top:8px;display:flex;gap:16px;flex-wrap:wrap}
+    nav a{color:#fff;font-weight:bold}
+    .container{max-width:1100px;margin:auto;padding:20px}
+    /* Layout chính: Grid */
+    .news-layout{
+      display:grid;
+      grid-template-columns:2fr 1fr;
+      gap:20px;
+    }
+    /* Bài viết chính */
+    .main-article{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:10px;
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+    }
+    .main-article img{width:100%;height:250px;object-fit:cover}
+    .main-article .content{padding:16px}
+    .main-article h2{margin-bottom:8px}
+    /* Sidebar */
+    .sidebar{display:flex;flex-direction:column;gap:16px}
+    .sidebar .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:10px;
+      padding:12px;
+    }
+    .sidebar h3{margin-bottom:8px;font-size:16px}
+    /* Danh sách tin nhỏ */
+    .news-list{
+      display:grid;
+      gap:12px;
+    }
+    .news-item{
+      display:flex;
+      gap:10px;
+      align-items:center;
+    }
+    .news-item img{
+      width:80px;height:60px;object-fit:cover;border-radius:6px;
+    }
+    .news-item h4{font-size:14px}
+    /* Grid tin tức khác */
+    .more-news{
+      margin-top:20px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:16px;
+    }
+    .news-card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:10px;
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+    }
+    .news-card img{width:100%;height:150px;object-fit:cover}
+    .news-card .content{padding:12px}
+    .news-card h3{font-size:16px;margin-bottom:6px}
+    footer{text-align:center;padding:16px;color:var(--muted);margin-top:20px;border-top:1px solid var(--border)}
+    @media(max-width:768px){
+      .news-layout{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📰 Trang Web Tin Tức</h1>
+    <nav>
+      <a href="#">Trang chủ</a>
+      <a href="#">Thời sự</a>
+      <a href="#">Công nghệ</a>
+      <a href="#">Thể thao</a>
+      <a href="#">Giải trí</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="news-layout">
+      <!-- Bài viết chính -->
+      <article class="main-article">
+        <img src="img/anh1.jpg" alt="Tin chính">
+        <div class="content">
+          <h2>Đà giảm của giá vàng trong nước chỉ bằng một nửa so với thế giới</h2>
+          <p>Sau khi tăng nhẹ phiên sáng ngày 24/10/2025, hầu hết các đơn vị kinh doanh vàng đều giảm giá mua, bán vàng miếng SJC trong phiên chiều.Trong phiên sáng, công ty SJC niêm yết giá mua, bán vàng miếng SJC ở mức 147,8 triệu – 149,8 triệu đồng/lượng, tăng 300 nghìn đồng/lượng so với phiên hôm qua (23/10).Tuy nhiên, mở cửa phiên chiều, thương hiệu này niêm yết giá mua vào vàng miếng SJC ở mức 146,8 triệu đồng/lượng còng giá vàng miếng bán ra là 148,8 triệu đồng/lượng. Đây cũng là mức giá giao dịch tại DOJI, PNJ và Ngọc Thẩm.</p>
+        </div>
+      </article>
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="card">
+          <h3>Tin nổi bật</h3>
+          <div class="news-list">
+            <div class="news-item">
+              <img src="img/anha.webp" alt="">
+              <h4>Thủ tướng kêu gọi các nước ASEAN tăng hợp tác, kết nối toàn diện</h4>
+            </div>
+            <div class="news-item">
+              <img src="img/anhaa.webp" alt="">
+              <h4>Bốn điểm nhấn chiến thuật có thể định đoạt El Clasico</h4>
+            </div>
+            <div class="news-item">
+              <img src="img/anhbb.webp" alt="">
+              <h4>Cơn sốt vàng tại Australia</h4>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tin tức khác -->
+    <section class="more-news">
+      <div class="news-card">
+        <img src="img/anh2.webp" alt="">
+        <div class="content">
+          <h3>Ông Trump đồng ký thỏa thuận ngừng bắn Thái Lan - Campuchia</h3>
+          <p>Tổng thống Trump cùng ký một thỏa thuận ngừng bắn giữa Thái Lan và Campuchia tại Malaysia, gọi đây là một "bước tiến lịch sử".</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="img/anh3.webp" alt="">
+        <div class="content">
+          <h3>Quán quân Olympia 2025: Không còn gì hối tiếc vì đã chơi hết mình</h3>
+          <p>Bảo Khánh, quán quân Olympia 2025, nói không có gì hối tiếc vì đã thể hiện được hết năng lực, tâm đắc với phần thi Về đích giúp em lội ngược dòng, hơn người về nhì chỉ 5 điểm.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="img/anh4.webp" alt="">
+        <div class="content">
+          <h3>Công viên 395 ha ở TP HCM hơn 30 năm dang dở</h3>
+          <p>Công viên Lịch sử - Văn hóa Dân tộc TP Thủ Đức cũ quy hoạch năm 1992, mới chỉ hoàn thành vài hạng mục, phần lớn diện tích đất trống, cây mọc um tùm.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Triển — Dự án 3: Trang Web Tin Tức
+  </footer>
+</body>
+</html>

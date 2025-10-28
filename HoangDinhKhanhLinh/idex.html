@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - Hoàng Đinh Khánh Linh</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="profile-card">
+        <img src="img/ảnh a.jpg" alt="Ảnh đại diện" class="avatar">
+        <h2 class="name">Hoàng Đinh Khánh Linh</h2>
+        <p class="title">27TH02</p>
+      </div>
+
+      <nav class="menu">
+        <ul>
+          <li><a href="#" onclick="showSection('contact')">Liên hệ</a></li>
+          <li><a href="#" onclick="showSection('profile')">Hồ sơ</a></li>
+          <li><a href="#" onclick="showSection('social')">Mạng xã hội</a></li>
+        </ul>
+      </nav>
+
+      <a href="idex.html" class="cv-btn">XEM CV</a>
+    </aside>
+
+    <!-- Nội dung phải -->
+    <main class="content">
+      <h1 class="page-heading">Hồ sơ cá nhân</h1>
+
+      <!-- Section mặc định -->
+      <div id="default" class="section active">
+        <h2><i class="fa-solid fa-images"></i> Góc ảnh của Linh</h2>
+        <p class="intro">Trước khi bạn khám phá hồ sơ của Klinh, Klinh có một vài hình ảnh cá nhân ở đây, vì Klinh rất thích chụp ảnh đó 💖</p>
+
+        <div class="gallery">
+          <img src="img/g.jpg" alt="Linh 1" onclick="zoomImage(this)">
+          <img src="img/h.jpg" alt="Linh 2" onclick="zoomImage(this)">
+          <img src="img/i.jpg" alt="Linh 3" onclick="zoomImage(this)">
+        </div>
+
+        <!-- Khung ảnh phóng to -->
+        <div id="zoomBox" onclick="closeZoom()">
+          <img id="zoomedImg" src="" alt="Phóng to">
+        </div>
+      </div>
+
+      <!-- Section Liên hệ -->
+      <div id="contact" class="section">
+        <h2><i class="fa-solid fa-envelope-heart"></i> Kết nối với Linh</h2>
+        <p class="intro">Nếu bạn muốn trò chuyện, hợp tác, hoặc đơn giản là gửi lời chào dễ thương, hãy liên hệ với mình qua các kênh dưới đây nhé 💌</p>
+
+        <div class="contact-cards">
+          <div class="contact-card">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <p><a href="mailto:24050077@student.bdu.edu.vn">24050077@student.bdu.edu.vn</a></p>
+          </div>
+
+          <div class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <h3>Điện thoại</h3>
+            <p><a href="tel:0877447619">0877 447 619</a></p>
+          </div>
+
+          <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Vị trí</h3>
+            <p>Khu phố Tân An, Tân Khánh, TP. Hồ Chí Minh</p>
+          </div>
+
+          <div class="contact-card">
+            <i class="fa-solid fa-comment-dots"></i>
+            <h3>Gửi tin nhắn</h3>
+            <p><a href="#social">Nhắn qua mạng xã hội</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section Hồ sơ -->
+      <div id="profile" class="section">
+        <h2>Hồ sơ</h2>
+        <div class="sections">
+          <a href="intro.html" class="section-card" target="_blank">Giới thiệu</a>
+          <a href="hobbies.html" class="section-card">Sở thích</a>
+          <a href="skills.html" class="section-card">Kỹ năng</a>
+        </div>
+      </div>
+
+      <!-- Section Mạng xã hội -->
+      <div id="social" class="section">
+        <h2>Mạng xã hội</h2>
+        <div class="social-buttons">
+          <a href="https://www.facebook.com/share/16QACRXuss/?mibextid=wwXIfr" target="_blank" class="btn fb">
+            <i class="fab fa-facebook-f"></i> Facebook
+          </a>
+          <a href="https://www.tiktok.com/@baoboiyeuanhd?_t=ZS-90uyOS1zcWI&_r=1" target="_blank" class="btn tiktok">
+            <i class="fab fa-tiktok"></i> TikTok
+          </a>
+          <a href="https://www.instagram.com/_khah.lih_2k6?igsh=MTVoZ3Fqd3pmbmYw" target="_blank" class="btn ig">
+            <i class="fab fa-instagram"></i> Instagram
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    function showSection(id) {
+      // Ẩn tất cả các section
+      document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+
+      // Hiện section được chọn
+      const target = document.getElementById(id);
+      if (target) {
+        target.classList.add('active');
+      }
+    }
+
+    function zoomImage(img) {
+      const zoomBox = document.getElementById("zoomBox");
+      const zoomedImg = document.getElementById("zoomedImg");
+      zoomedImg.src = img.src;
+      zoomBox.classList.add("show");
+    }
+
+    function closeZoom() {
+      document.getElementById("zoomBox").classList.remove("show");
+    }
+
+    // Hiển thị phần mặc định khi mở trang
+    window.onload = function() {
+      showSection('default');
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dự án 2: Ứng dụng To‑Do List</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      color: #1f2937;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #06b6d4;
+      text-align: center;
+    }
+    .todo-app {
+      max-width: 500px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.1);
+    }
+    .todo-input {
+      display: flex;
+      gap: 10px;
+    }
+    .todo-input input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+    .todo-input button {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      background: linear-gradient(135deg,#06b6d4,#fb7185);
+      color: #fff;
+      cursor: pointer;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px;
+      border-bottom: 1px solid #eee;
+    }
+    li.done .text {
+      text-decoration: line-through;
+      color: #999;
+    }
+    .actions button {
+      margin-left: 6px;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .complete {
+      background: #06b6d4;
+      color: #fff;
+    }
+    .delete {
+      background: #fb7185;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>✅ Ứng dụng To‑Do List</h1>
+  <p style="text-align:center">Ứng dụng ghi chú công việc đơn giản, có thể thêm, xóa, đánh dấu hoàn thành bằng JavaScript thuần.</p>
+
+  <div class="todo-app">
+    <div class="todo-input">
+      <input id="taskInput" type="text" placeholder="Nhập công việc...">
+      <button onclick="addTask()">Thêm</button>
+    </div>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script>
+    const taskInput = document.getElementById('taskInput');
+    const taskList = document.getElementById('taskList');
+
+    function addTask() {
+      const text = taskInput.value.trim();
+      if (!text) return;
+      const li = document.createElement('li');
+      li.innerHTML = `
+        <span class="text">${text}</span>
+        <div class="actions">
+          <button class="complete">Hoàn thành</button>
+          <button class="delete">Xóa</button>
+        </div>
+      `;
+      // nút hoàn thành
+      li.querySelector('.complete').addEventListener('click', () => {
+        li.classList.toggle('done');
+      });
+      // nút xóa
+      li.querySelector('.delete').addEventListener('click', () => {
+        li.remove();
+      });
+      taskList.appendChild(li);
+      taskInput.value = '';
+    }
+
+    taskInput.addEventListener('keydown', e => {
+      if (e.key === 'Enter') addTask();
+    });
+  </script>
+  <footer>
+    © 2025 Triển — Dự án 2: Ứng dụng To‑Do List
+  </footer>
+</body>
+</html>

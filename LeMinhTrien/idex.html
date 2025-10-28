@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV Cá Nhân - Triển</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="style.css" />
+   <link rel="stylesheet" href="style.css" />
+
+
+  <style>
+  
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand"><span class="dot"></span> Triển</div>
+      <nav class="nav-links">
+        <a href="#about">Thông tin</a>
+        <a href="#career">Nghề nghiệp</a>
+        <a href="#skills">Kỹ năng</a>
+        <a href="#projects">Dự án</a>
+        <a href="#contact">Liên hệ</a>
+        <button id="themeToggle" class="toggle-btn" aria-label="Chuyển chế độ">Dark/Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / BANNER -->
+  <section class="hero">
+    <div class="hero-content reveal">
+      <img class="avatar" src="img/anhcc.jpg" alt="Ảnh cá nhân của Triển" />
+      <h1 class="title">Triển — Frontend Developer</h1>
+      <div class="cta">
+        <a class="btn btn-primary" href="duan.html">Xem dự án</a>
+        <button class="btn" onclick="window.print()">Tải CV PDF</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NỘI DUNG CHÍNH -->
+  <main class="container">
+
+    <!-- THÔNG TIN CÁ NHÂN -->
+    <section id="about" class="card reveal">
+      <h2 class="section-title">Thông tin cá nhân</h2>
+      <ul class="info-list">
+        <li class="info-item"><span class="info-key">Họ tên:</span><span>Lê Minh Triển</span></li>
+        <li class="info-item"><span class="info-key">Ngày sinh:</span><span>18/05/2006</span></li>
+        <li class="info-item"><span class="info-key">SĐT:</span><span>0912345678</span></li>
+        <li class="info-item"><span class="info-key">Địa chỉ:</span><span>Tây Ninh</span></li>
+      </ul>
+    </section>
+
+    <!-- MỤC TIÊU NGHỀ NGHIỆP -->
+    <section id="career" class="card reveal">
+      <h2 class="section-title">Mục tiêu nghề nghiệp</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-role">6–12 tháng</div>
+          <div class="tl-meta">Thành thạo React + TypeScript, xây 3–5 dự án thực tế.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-role">1–2 năm</div>
+          <div class="tl-meta">Đảm nhiệm vị trí Frontend chính, tối ưu hiệu năng & accessibility.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-role">>2 năm</div>
+          <div class="tl-meta">Hướng tới Fullstack (Node.js) hoặc Frontend Lead.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SỞ THÍCH -->
+    <section id="hobbies" class="card reveal">
+    <h2 class="section-title">Sở thích</h2>
+    <div class="hobby-list">
+      <div class="hobby-item">
+        <img src="img/anh5.jpg" alt="Du lịch" class="hobby-img">
+        <span>🧭 Thích đi du lịch khám phá những nơi mới mẻ và làm những điều thú vị</span>
+      </div>
+      <div class="hobby-item">
+        <img src="img/anh10.jpg" alt="Chơi game" class="hobby-img">
+        <span>🎮 Chơi game</span>
+      </div>
+      <div class="hobby-item">
+        <img src="img/anh11.jpg" alt="Nghe nhạc" class="hobby-img">
+        <span>🎧 Nghe nhạc</span>
+      </div>
+      <div class="hobby-item">
+        <img src="img/anh12.jpg" alt="Thể thao" class="hobby-img">
+        <span>⚽ Thể thao</span>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- NGÔN NGỮ & KỸ NĂNG -->
+    <section id="skills" class="card reveal">
+      <h2 class="section-title">Ngôn ngữ & Kỹ năng</h2>
+      <p class="section-subtitle">Điền mức độ thành thạo thực tế của bạn.</p>
+      <div class="grid grid-2">
+        <div class="skill">
+          <div class="circle" style="--pct: 50%;">
+            <span>85%</span>
+          </div>
+          <div>
+            <div class="tl-role">HTML/CSS</div>
+            <div class="tl-meta">Responsive, Flex/Grid, Animation</div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="circle" style="--pct: 60%;">
+            <span>75%</span>
+          </div>
+          <div>
+            <div class="tl-role">JavaScript</div>
+            <div class="tl-meta">ES6+, Async, DOM, API</div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="circle" style="--pct: 40%;">
+            <span>65%</span>
+          </div>
+          <div>
+            <div class="tl-role">React</div>
+            <div class="tl-meta">Hooks, Router, State Management</div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="circle" style="--pct: 65%;">
+            <span>60%</span>
+          </div>
+          <div>
+            <div class="tl-role">English</div>
+            <div class="tl-meta">Reading Docs, Communication</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHỨNG CHỈ - GIẢI THƯỞNG -->
+    <section id="certificates" class="card reveal">
+      <h2 class="section-title">Chứng chỉ - Giải thưởng</h2>
+      <p class="section-subtitle"> Tạm thời chưa có.</p>
+      <ul class="info-list">
+        <li class="info-item"><span class="info-key">2024:</span><span>xém có</span></li>
+      </ul>
+    </section>
+    <!-- LIÊN HỆ -->
+    <section id="contact" class="card reveal">
+      <h2 class="section-title">Liên hệ</h2>
+      <div class="grid grid-2">
+        <div>
+          <div class="contact-list">
+            <div class="contact-item"><span class="badge">Email</span><a href="https://support.google.com/mail/answer/8494?hl=vi&co=GENIE.Platform%3DDesktop">24050050@studen.bdu.edu.vn</a></div>
+            <div class="contact-item"><span class="badge">Facebook</span><a href="https://www.facebook.com/minhtrien.le.355" target="_blank">facebook.com/username</a></div>
+            <div class="contact-item"><span class="badge">Instagram</span><a href="https://www.instagram.com/tinviet3040/" target="_blank">instagram.com/username</a></div>
+          </div>
+        </div>
+        <form class="form" onsubmit="handleSubmit(event)">
+          <div class="field">
+            <label for="name">Họ tên</label>
+            <input id="name" name="name" type="text" placeholder="Nhập tên của bạn" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="message">Tin nhắn</label>
+            <textarea id="message" name="message" rows="4" placeholder="Nội dung liên hệ..." required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Gửi liên hệ</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Triển — 27 Đại Lộ Bình Dương
+  </footer>
+
+  <script>
+    // =========================
+    // THEME TOGGLE (DARK/LIGHT)
+    // =========================
+    const root = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+
+    // Khởi tạo theme từ localStorage
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    root.classList.toggle('light', savedTheme === 'light');
+
+    themeToggle.addEventListener('click', () => {
+      const isLight = root.classList.toggle('light');
+      localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    });
+
+    // =========================
+    // SCROLL REVEAL
+    // =========================
+    const revealEls = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => io.observe(el));
+
+    // =========================
+    // FORM SUBMIT (DEMO)
+    // =========================
+    function handleSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const data = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        message: form.message.value.trim(),
+      };
+      alert(`Cảm ơn ${data.name}! Mình đã nhận tin nhắn:\n\n${data.message}\n\nLiên hệ sẽ phản hồi qua: ${data.email}`);
+      form.reset();
+    }
+  </script>
+</body>
+</html>

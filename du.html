@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV Cá Nhân - Thành Dư | Portfolio</title>
+  <meta name="description" content="Portfolio và CV cá nhân của Thành Dư - Sinh viên CNTT chuyên về phát triển phần mềm và Frontend Development">
+  
+  <!-- Preload -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" as="style">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css.css" />
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💼</text></svg>">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-spinner">
+      <div class="spinner-ring"></div>
+      <div class="spinner-ring"></div>
+      <div class="spinner-ring"></div>
+    </div>
+    <p class="loader-text">Đang tải...</p>
+  </div>
+
+  <!-- Particle Background -->
+  <canvas id="particles-bg"></canvas>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress-bar"></div>
+
+  <!-- Hero -->
+  <header class="hero" id="top">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles"></div>
+    <div class="hero-content">
+      <div class="profile-avatar">
+        <img src="img/CaNhan.jpg" alt="Thành Dư" />
+        <div class="avatar-ring"></div>
+      </div>
+      <h1 class="hero-title">
+        Xin chào, tôi là <span class="typing-text">Thành Dư</span>
+      </h1>
+      <p class="hero-subtitle">
+        <span class="role-badge">Phát Triển Phần Mềm</span>
+        <span class="separator">|</span>
+        <span class="role-badge">Sinh viên CNTT</span>
+      </p>
+      <div class="hero-quotes">
+        <blockquote class="quote-item">
+          <i class="fas fa-quote-left"></i>
+          Không ngừng học hỏi để phát triển bản thân mỗi ngày.
+          <i class="fas fa-quote-right"></i>
+        </blockquote>
+        <blockquote class="quote-item">
+          <i class="fas fa-quote-left"></i>
+          Con đường phía trước là do chính mình chọn.
+          <i class="fas fa-quote-right"></i>
+        </blockquote>
+      </div>
+      <a href="#contact" class="btn-primary">
+        <span class="btn-content">Liên hệ với tôi</span>
+        <span class="btn-glow"></span>
+      </a>
+    </div>
+  
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">Thành Dư</div>
+      <div class="nav-links">
+        <a href="#info" class="nav-link">
+          <i class="fas fa-user"></i>
+          <span>Thông tin</span>
+        </a>
+        <a href="#career" class="nav-link">
+          <i class="fas fa-bullseye"></i>
+          <span>Mục tiêu</span>
+        </a>
+        <a href="#skills" class="nav-link">
+          <i class="fas fa-code"></i>
+          <span>Kỹ năng</span>
+        </a>
+        <a href="#timeline" class="nav-link">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Học vấn</span>
+        </a>
+        <a href="#projects" class="nav-link">
+          <i class="fas fa-laptop-code"></i>
+          <span>Dự án</span>
+        </a>
+        <a href="#gallery" class="nav-link">
+          <i class="fas fa-images"></i>
+          <span>Ảnh</span>
+        </a>
+        <a href="#contact" class="nav-link">
+          <i class="fas fa-envelope"></i>
+          <span>Liên hệ</span>
+        </a>
+      </div>
+      <button id="mode-toggle" class="mode-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="mobile-toggle" aria-label="Mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main layout -->
+  <main class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <section id="info" class="card reveal" data-tilt>
+        <div class="card-glow"></div>
+        <div class="section-icon">
+          <i class="fas fa-user-circle"></i>
+        </div>
+        <h2>Thông tin cá nhân</h2>
+        <ul class="info-list">
+          <li>
+            <i class="fas fa-signature"></i>
+            <div>
+              <strong>Họ tên:</strong>
+              <span>Thành Dư</span>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-birthday-cake"></i>
+            <div>
+              <strong>Ngày sinh:</strong>
+              <span>11/04/2005</span>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Email:</strong>
+              <span>thanhduw8386@gmail.com</span>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong>Điện thoại:</strong>
+              <span>0909 456 789</span>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Địa điểm:</strong>
+              <span>Bình Dương</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="hobbies" class="card reveal" data-tilt>
+        <div class="card-glow"></div>
+        <div class="section-icon">
+          <i class="fas fa-heart"></i>
+        </div>
+        <h2>Sở thích</h2>
+        <ul class="hobby-list">
+          <li class="hobby-item hobby-flip">
+            <div class="hobby-flip-inner">
+              <div class="hobby-flip-front">
+                <div class="hobby-img-wrapper">
+                  <img src="img/sach.jpg" alt="Đọc sách">
+                </div>
+                <span>Đọc sách</span>
+              </div>
+              <div class="hobby-flip-back">
+                <i class="fas fa-book"></i>
+                <p>Yêu thích sách công nghệ và phát triển bản thân</p>
+              </div>
+            </div>
+          </li>
+          <li class="hobby-item hobby-flip">
+            <div class="hobby-flip-inner">
+              <div class="hobby-flip-front">
+                <div class="hobby-img-wrapper">
+                  <img src="img/thethao.jpg" alt="Thể thao">
+                </div>
+                <span>Thể thao</span>
+              </div>
+              <div class="hobby-flip-back">
+                <i class="fas fa-running"></i>
+                <p>Bóng đá và chạy bộ buổi sáng</p>
+              </div>
+            </div>
+          </li>
+          <li class="hobby-item hobby-flip">
+            <div class="hobby-flip-inner">
+              <div class="hobby-flip-front">
+                <div class="hobby-img-wrapper">
+                  <img src="img/Nghenhac.png" alt="Nghe nhạc">
+                </div>
+                <span>Nghe nhạc</span>
+              </div>
+              <div class="hobby-flip-back">
+                <i class="fas fa-music"></i>
+                <p">Lo-fi và nhạc acoustic</p>
+              </div>
+            </div>
+          </li>
+          <li class="hobby-item hobby-flip">
+            <div class="hobby-flip-inner">
+              <div class="hobby-flip-front">
+                <div class="hobby-img-wrapper">
+                  <img src="img/canhdep.jpg" alt="Ngắm Cảnh">
+                </div>
+                <span>Ngắm Cảnh</span>
+              </div>
+              <div class="hobby-flip-back">
+                <i class="fas fa-mountain"></i>
+                <p>Khám phá thiên nhiên và chụp ảnh</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="languages" class="card reveal" data-tilt>
+        <div class="card-glow"></div>
+        <div class="section-icon">
+          <i class="fas fa-language"></i>
+        </div>
+        <h2>Ngôn ngữ</h2>
+        <ul class="info-list">
+          <li>
+            <i class="fas fa-comment"></i>
+            <div>
+              <strong>Tiếng Anh:</strong>
+              <span>Giao tiếp cơ bản</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- Main content -->
+    <div class="main">
+      <section id="career" class="card reveal" data-tilt>
+        <div class="card-glow"></div>
+        <div class="section-icon">
+          <i class="fas fa-bullseye"></i>
+        </div>
+        <h2>Mục tiêu nghề nghiệp</h2>
+        <p class="career-text">
+          Phát triển phần mềm, sự nghiệp Frontend với nền tảng vững về HTML, CSS, C++.
+          Tập trung vào trải nghiệm người dùng, tối ưu hiệu năng, và chất lượng sản phẩm.
+          Phát triển phần mềm chuyên nghiệp.
+        </p>
+      </section>
+
+      <section id="skills" class="card reveal">
+        <div class="section-icon">
+          <i class="fas fa-code"></i>
+        </div>
+        <h2>Kỹ năng</h2>
+        <div class="skills-grid">
+          <div class="skill-card" data-tilt>
+            <div class="skill-icon">
+              <div class="skill-icon-placeholder" style="background: linear-gradient(135deg, #e34c26, #f06529);">
+                <i class="fab fa-html5"></i>
+              </div>
+            </div>
+            <h3>HTML</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="61">
+                <span class="skill-percent">61%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-tilt>
+            <div class="skill-icon">
+              <div class="skill-icon-placeholder" style="background: linear-gradient(135deg, #264de4, #2965f1);">
+                <i class="fab fa-css3-alt"></i>
+              </div>
+            </div>
+            <h3>CSS</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="47">
+                <span class="skill-percent">47%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-tilt>
+            <div class="skill-icon">
+              <div class="skill-icon-placeholder" style="background: linear-gradient(135deg, #00599c, #004482);">
+                <i class="fas fa-code"></i>
+              </div>
+            </div>
+            <h3>C++</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="47">
+                <span class="skill-percent">47%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="awards" class="card reveal" data-tilt>
+        <div class="card-glow"></div>
+        <div class="section-icon">
+          <i class="fas fa-trophy"></i>
+        </div>
+        <h2>Chứng chỉ - Giải thưởng</h2>
+        <p class="no-awards">Đang nỗ lực để đạt được những thành tựu đầu tiên!</p>
+      </section>
+
+      <section id="timeline" class="card reveal">
+        <div class="section-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <h2>Học vấn & Kinh nghiệm</h2>
+        <div class="timeline">
+          <div class="timeline-line"></div>
+
+          <article class="timeline-item">
+            <div class="timeline-dot">
+              <i class="fas fa-school"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-date">2023</div>
+              <h3>Là học sinh</h3>
+              <p>Tốt nghiệp THPT và nghề. Bắt đầu nghiên cứu về phát triển phần mềm.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot">
+              <i class="fas fa-university"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-date">2025 - nay</div>
+              <h3>Đại học CNTT</h3>
+              <p>Sinh viên ngành Công nghệ Thông tin. Làm project học kỳ về thiết kế web.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="card reveal">
+        <div class="section-icon">
+          <i class="fas fa-laptop-code"></i>
+        </div>
+        <h2>Dự án</h2>
+    <div class="projects-grid">
+  <div class="project-card" data-tilt>
+    <div class="project-img-wrapper">
+      <img src="img/banhang.jpg" alt="Website bán hàng" />
+      <div class="project-overlay">
+        <div class="project-info">
+          <h3>Website bán hàng</h3>
+          <p>React + NodeJS</p>
+          <div class="project-tags">
+            <span class="tag">Frontend</span>
+            <span class="tag">REST API</span>
+          </div>
+        </div>
+        <div class="project-action">
+          <a href="duan1.html">
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+</div>
+
+
+          <div class="project-card" data-tilt>
+            <div class="project-img-wrapper">
+              <img src="img/blog.png" alt="Blog cá nhân" />
+              <div class="project-overlay">
+                <div class="project-info">
+                  <h3>Blog cá nhân</h3>
+                  <p>HTML/CSS/JS</p>
+                  <div class="project-tags">
+                    <span class="tag">SPA</span>
+                    <span class="tag">Responsive</span>
+                  </div>
+                </div>
+                <div class="project-action">
+          <a href="duan2.html">
+            <i class="fas fa-arrow-right"></i>
+          </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEW: Personal Photo Gallery Section -->
+
+
+      <section id="contact" class="card contact reveal">
+        <div class="section-icon">
+          <i class="fas fa-paper-plane"></i>
+        </div>
+        <h2>Liên hệ</h2>
+        <p class="contact-intro">Hãy kết nối với tôi qua các kênh sau:</p>
+        <div class="contact-links">
+          <a href="https://www.facebook.com/ismethanhdu/" target="_blank" rel="noopener" class="contact-btn">
+            <i class="fab fa-facebook"></i>
+            <span>Facebook</span>
+          </a>
+          <a href="https://www.instagram.com/ismethanhdu/" target="_blank" rel="noopener" class="contact-btn">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+          </a>
+          <a href="mailto:thanhduw8386@gmail.com" class="contact-btn">
+            <i class="fas fa-envelope"></i>
+            <span>Email</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>© 2025 <strong>Thành Dư</strong> — CV Online</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/ismethanhdu/" target="_blank" aria-label="Facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/ismethanhdu" target="_blank" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+    <a href="BEYONDER.html" class="back-to-top" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+  </footer> <!-- Nút quay lại BEYONDER -->
+  <div class="back-btn">
+    <a href="index.html" class="btn-primary">
+      <i class="fas fa-arrow-left"></i> Quay lại BEYONDER Team
+    </a>
+  </div>
+
+  <a href="#top" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+</footer>
+
+    
+
+
+  <!-- Scripts -->
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dự Án Thiết Kế Web - Lý Phú Vinh</title>
+  <link rel="stylesheet" href="duan.css" />
+  <style>
+    body {
+      background: #f9f9f9;
+      color: #333;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(120deg, #007acc, #66ccff);
+      padding: 40px 10%;
+      color: white;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+    }
+
+    .projects-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      padding: 60px 10%;
+    }
+
+    .project-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .project-info {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .project-info h3 {
+      color: #007acc;
+      font-size: 1.3em;
+      margin-bottom: 10px;
+    }
+
+    .project-info p {
+      font-size: 0.95em;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    /* === Nút nổi === */
+    .btn-floating {
+      display: inline-block;
+      margin-top: 15px;
+      background: linear-gradient(135deg, #007acc, #1e90ff);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95em;
+      letter-spacing: 0.5px;
+      box-shadow: 0 6px 15px rgba(0, 122, 204, 0.3);
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .btn-floating:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0, 122, 204, 0.5);
+      background: linear-gradient(135deg, #005b99, #0099ff);
+    }
+
+    .btn-floating:active {
+      transform: scale(0.97);
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin: 30px auto;
+      background: #007acc;
+      color: white;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn-back:hover {
+      background: #005b99;
+    }
+
+    footer {
+      text-align: center;
+      background: #007acc;
+      color: white;
+      padding: 15px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dự Án Thiết Kế Web - Lý Phú Vinh</h1>
+  </header>
+
+  <main>
+    <section class="projects-container">
+      <!-- Dự án 1 -->
+      <div class="project-card">
+        <img src="img/visual-studio-code.jpg" alt="Dự án CV cá nhân">
+        <div class="project-info">
+          <h3>Website Giới Thiệu CV Bản Thân</h3>
+          <a href="duan1.1.html" class="btn-floating">
+            🚀 Xem Chi Tiết Dự Án
+          </a>
+        </div>
+      </div>
+
+      
+
+    <div class="back-btn">
+      <a href="index.html" class="btn-back">⬅ Quay lại Trang Chủ</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Lý Phú Vinh - Thiết kế bởi chính tôi 💙</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dự án: Trang CV cá nhân</title>
+  <link href="idex.html" rel="stylesheet" />
+  <style>
+    :root{
+      --primary:#06b6d4;      /* Xanh ngọc */
+      --primary2:#0ea5e9;     /* Cyan đậm */
+      --accent:#fb7185;       /* Cam san hô */
+      --bg:#f9fafb;           /* Nền sáng */
+      --card:#ffffff;
+      --text:#1f2937;
+      --muted:#64748b;
+      --border:#e5e7eb;
+      --shadow:rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--text);line-height:1.65}
+    a{color:var(--primary2);text-decoration:none}
+    /* Header */
+    header{
+      background:linear-gradient(135deg,rgba(6,182,212,.16),rgba(251,113,133,.16));
+      border-bottom:1px solid var(--border);
+    }
+    .hero{
+      max-width:1000px;margin:auto;padding:28px 16px;text-align:center;
+    }
+    .hero h1{
+      margin:0 0 8px;font-size:28px;font-weight:700;
+      background:linear-gradient(90deg,var(--primary2),var(--accent));
+   
+    }
+    .hero p{margin:6px 0;color:var(--muted)}
+    .btn{
+      display:inline-block;margin:8px 6px;padding:10px 14px;border-radius:10px;
+      border:1px solid var(--border);background:#fff;color:#111;font-weight:500
+    }
+    .btn-primary{
+      border:none;color:#fff;background:linear-gradient(135deg,var(--primary),var(--primary2))
+    }
+    .btn-primary:hover{background:linear-gradient(135deg,var(--primary2),var(--accent))}
+    /* Container */
+    .container{max-width:1000px;margin:auto;padding:24px 16px;display:grid;gap:18px}
+    .card{
+      background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;
+      box-shadow:0 4px 12px var(--shadow)
+    }
+    .title{font-size:18px;font-weight:700;margin:0 0 8px}
+    .subtitle{color:var(--muted);margin:0 0 10px}
+    .grid{display:grid;gap:16px}
+    .grid-2{grid-template-columns:1.2fr .8fr}
+    @media (max-width:768px){.grid-2{grid-template-columns:1fr}}
+    /* List */
+    .list{padding:0;margin:0;list-style:none}
+    .list li{margin:6px 0}
+    /* Preview */
+    .preview{border-radius:12px;overflow:hidden;border:1px solid var(--border);background:#fff}
+    .preview img{width:100%;height:220px;object-fit:cover}
+    /* Badges */
+    .badges{display:flex;flex-wrap:wrap;gap:8px}
+    .badge{
+      padding:6px 10px;border-radius:20px;border:1px solid var(--border);
+      background:rgba(6,182,212,.12);font-size:13px
+    }
+    .badge.accent{background:rgba(251,113,133,.12)}
+    /* Footer */
+    footer{text-align:center;color:var(--muted);padding:18px;border-top:1px solid var(--border)}
+  </style>
+</head>
+<body>
+
+  <!-- Header / Hero -->
+  <header>
+    <div class="hero">
+      <h1>Dự án: Trang CV cá nhân</h1>
+      <p>Website CV online giới thiệu bản thân, kỹ năng, dự án và liên hệ. Xây dựng bằng HTML, CSS, JavaScript với responsive layout.</p>
+      <div>
+        <a class="btn btn-primary" href="idex.html" target="_blank">Xem CV</a>
+        <a class="btn" href="idex.html" target="_blank">Quay lại</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Nội dung -->
+  <main class="container">
+    <!-- Tổng quan + Ảnh preview -->
+    <section class="grid grid-2">
+      <div class="card">
+        <h2 class="title">Tổng quan</h2>
+        <p class="subtitle">Mục tiêu, phạm vi và giá trị của dự án</p>
+        <ul class="list">
+          <li><strong>Mục tiêu:</strong> Tạo CV online chuyên nghiệp, dễ chỉnh sửa và trình bày rõ ràng.</li>
+          <li><strong>Phạm vi:</strong> Banner/Hero, Navbar, Thông tin cá nhân, Mục tiêu nghề nghiệp, Sở thích, Kỹ năng, Chứng chỉ, Dự án, Liên hệ.</li>
+          <li><strong>Giá trị:</strong> Thể hiện kỹ năng frontend, phong cách thiết kế và độ hoàn thiện.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2 class="title">Ảnh preview</h2>
+        <div class="preview">
+          <img src="img/anh7.jpg" alt="Ảnh preview trang CV">
+        </div>
+      </div>
+    </section>
+
+    <!-- Tính năng chính -->
+    <section class="card">
+      <h2 class="title">Tính năng chính</h2>
+      <div class="badges">
+        <span class="badge">Responsive layout</span>
+        <span class="badge">Sticky navbar</span>
+        <span class="badge accent">Hover & animation</span>
+        <span class="badge">Scroll reveal</span>
+        <span class="badge">Clean code & comment</span>
+        <span class="badge accent">Màu xanh ngọc + cam san hô</span>
+      </div>
+      <ul class="list" style="margin-top:10px">
+        <li><strong>Hero:</strong> Tiêu đề gradient, nút CTA “Xem dự án”, “Tải CV PDF”.</li>
+        <li><strong>Skills:</strong> Thanh tiến độ/kỹ năng trực quan.</li>
+        <li><strong>Projects:</strong> Card dự án có ảnh preview, Demo/GitHub.</li>
+        <li><strong>Contact:</strong> Liên kết GitHub, Facebook, Instagram, LinkedIn.</li>
+      </ul>
+    </section>
+
+    <!-- Công nghệ sử dụng -->
+    <section class="card">
+      <h2 class="title">Công nghệ sử dụng</h2>
+      <ul class="list">
+        <li><strong>HTML5:</strong> Semantic sections, cấu trúc rõ ràng.</li>
+        <li><strong>CSS3:</strong> Flex/Grid, gradient, hover, animation nhẹ.</li>
+        <li><strong>JavaScript:</strong> IntersectionObserver cho hiệu ứng xuất hiện khi cuộn, in PDF, localStorage (nếu có theme toggle).</li>
+      </ul>
+    </section>
+
+    <!-- Liên kết -->
+    <section class="card">
+      <h2 class="title">Liên kết</h2>
+      <ul class="list">
+        <li><strong>Demo CV:</strong> <a href="index.html" target="_blank">index.html</a></li>
+        <li><strong>GitHub Repo:</strong> <a href="https://github.com/username/cv-project" target="_blank">github.com/username/cv-project</a></li>
+        <li><strong>Screenshot:</strong> <code>cv-preview.jpg</code> (hãy thay bằng ảnh thật của bạn)</li>
+      </ul>
+    </section>
+
+    <!-- Ghi chú triển khai -->
+    <section class="card">
+      <h2 class="title">Ghi chú triển khai</h2>
+      <ul class="list">
+        <li>Đặt file này cùng thư mục với <code>index.html</code> và ảnh <code>cv-preview.jpg</code>.</li>
+        <li>Trong CV, thay link “Demo” của dự án CV trỏ tới <code>project-cv.html</code> để xem chi tiết.</li>
+        <li>Nếu deploy GitHub Pages: upload cả <code>index.html</code> và <code>project-cv.html</code>, sau đó cập nhật các link Demo cho đúng domain.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2025 Triển — Trang dự án CV cá nhân</footer>
+</body>
+</html>
